@@ -3,5 +3,11 @@ __pycache__/
 .env
 *.xlsx
 *.csv
+*.json
 !clean.csv
 !errors.csv
+!demo.csv
+!demo-errors.csv
+build/
+dist/
+*.spec
